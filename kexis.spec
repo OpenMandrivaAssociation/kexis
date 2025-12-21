@@ -8,6 +8,7 @@ URL:			https://sourceforge.net/projects/kexis/
 Source:			http://etree.org/shnutils/shntool/support/formats/kxs/win32/%{version}/%{name}-%{version}-shntool.tar.gz
 BuildRoot:		%{_tmppath}/%{name}-%{version}-build
 
+BuildRequires:	make
 %description
 Kexis is a lossless WAV file compressor. It encodes and decodes files in
 kxs file format.
